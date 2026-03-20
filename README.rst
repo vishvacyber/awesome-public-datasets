@@ -437,6 +437,7 @@ Economics
 * |OK_ICON| `World KLEMS - Analytical KLEMS-type data sets for a broad set of countries around the world. [...] <https://www.worldklems.net/wkanalytical>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/World KLEMS.yml>`_]
         
 * |OK_ICON| `Prop-Metrics — U.S. ZIP-Code-Level Real Estate Analytics Dataset - A comprehensive dataset [...] <https://www.prop-metrics.com>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/prop-metrics-real-estate-data.yml>`_]
+n* |OK_ICON| `Property Comps — Global Property Transaction Data - Aggregated government property transaction data from HM Land Registry (UK), DVF (France), HDB (Singapore), NYC DOF, Cook County Assessor (Chicago), Dubai DLD, covering 11 markets worldwide. <https://nwc-advisory.com>`_
     
 Education
 ---------
